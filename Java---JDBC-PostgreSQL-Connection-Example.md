@@ -14,7 +14,7 @@ To connect to the PostgreSQL database server from a Java program, you need to ha
 
 Add the PostgreSQL JDBC driver jar file to the project classpath.
 
-If you are using Maven build tool then use below PostgreSQL maven dependency:
+For maven users:
 ```xml
 <!-- https://mvnrepository.com/artifact/org.postgresql/postgresql -->
 <dependency>
