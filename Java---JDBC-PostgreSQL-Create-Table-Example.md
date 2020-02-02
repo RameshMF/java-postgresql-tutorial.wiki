@@ -116,4 +116,4 @@ CREATE TABLE users (ID INT PRIMARY KEY , NAME TEXT,  EMAIL VARCHAR(50),  COUNTRY
 ```
 So we have created a "users" table PostgreSQL database server successfully.
 
-In this tutorial, we have shown you how to create a table in PostgreSQL database using a Java program.
+In this tutorial, we have shown you how to create a table in a PostgreSQL database using a Java program.
