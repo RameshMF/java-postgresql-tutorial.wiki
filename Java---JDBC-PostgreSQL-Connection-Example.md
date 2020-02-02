@@ -35,7 +35,7 @@ Make sure that you have installed the PostgreSQL server on your system.
 
 You can use the following command to create a database in PostgresSQL server:
 ```
-CREATE DATABASE myDB;
+CREATE DATABASE mydb;
 ```
 
 # JDBC Connection to the PostgreSQL Database Server
