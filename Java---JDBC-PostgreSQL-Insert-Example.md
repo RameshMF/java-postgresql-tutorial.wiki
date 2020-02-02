@@ -43,7 +43,7 @@ To insert a row into a table, you follow these steps:
 * Execute the INSERT statement.
 * Close the database connection.
 
-Here is the complete Java program to insert a single row into "users" table in the PostgreSQL database:
+Here is the complete Java program to insert a single row into the "users" table in the PostgreSQL database:
 ```java
 package net.javaguides.postgresql.tutorial;
 
