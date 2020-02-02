@@ -2,11 +2,7 @@ This tutorial has been prepared for the beginners to help them understand the ba
 
 # What is PostgreSQL?
 
-PostgreSQL is a general-purpose and object-relational database management system, the most advanced open-source database system. PostgreSQL was designed to run on UNIX-like platforms. However, PostgreSQL was then also designed to be portable so that it could run on various platforms such as Mac OS X, Solaris, and Windows.
-
-PostgreSQL is free and open-source software. Its source code is available under PostgreSQL license, a liberal open source license. You are free to use, modify and distribute PostgreSQL in any form.
-
-PostgreSQL requires very minimum maintained efforts because of its stability.  Therefore, if you develop applications based on PostgreSQL, the total cost of ownership is low in comparison with other database management systems.
+PostgreSQL is a powerful, open source object-relational database system. It is a multi-user database management system. It runs on multiple platforms including Linux, FreeBSD, Solaris, Microsoft Windows, and Mac OS X. PostgreSQL is developed by the PostgreSQL Global Development Group.
 
 # Install PostgreSQL
 Use below link to install PostgreSQL step by step:
