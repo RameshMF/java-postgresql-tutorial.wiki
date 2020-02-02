@@ -12,7 +12,7 @@ We use below technologies in this tutorial:
 * JDBC - 4.2
 
 # Download PostgreSQL JDBC Driver
-To connect to the PostgreSQL database server from a Java program, you need to have a PostgreSQL JDBC driver. You can download the latest version of the driver on the postgresql.org website via the download page.
+To connect to the PostgreSQL database server from a Java program, you need to have a PostgreSQL JDBC driver. You can download the latest version of the driver on the [https://jdbc.postgresql.org/](https://jdbc.postgresql.org/).
 
 Add the PostgreSQL JDBC driver jar file to the project classpath.
 
