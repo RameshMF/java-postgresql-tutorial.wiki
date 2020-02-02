@@ -36,41 +36,42 @@ In the previous example, we have inserted an image into the database table. Now 
 package net.javaguides.postgresql.tutorial;
 
 import java.io.File;
-import java.io.FileInputStream;
+import java.io.FileOutputStream;
 import java.io.IOException;
 import java.sql.Connection;
 import java.sql.DriverManager;
 import java.sql.PreparedStatement;
+import java.sql.ResultSet;
 import java.sql.SQLException;
 import java.util.logging.Level;
 import java.util.logging.Logger;
 
-public class JavaPostgreSqlWriteImage {
+public class JavaPostgreSqlReadImage {
 
     public static void main(String[] args) {
 
-        String url = "jdbc:postgresql://localhost/myDB";
+        String url = "jdbc:postgresql://localhost:5432/mydb";
         String user = "postgres";
         String password = "root";
 
-        String query = "INSERT INTO images(data) VALUES(?)";
+        String query = "SELECT data, LENGTH(data) FROM images WHERE id = 1";
 
-        try (Connection con = DriverManager.getConnection(url, user, password); PreparedStatement pst = con.prepareStatement(query)) {
+        try (Connection con = DriverManager.getConnection(url, user, password); PreparedStatement pst = con.prepareStatement(query); ResultSet rs = pst.executeQuery()) {
 
-            File img = new File("java-logo.jpg");
+            rs.next();
 
-            try (FileInputStream fin = new FileInputStream(img)) {
+            File myFile = new File("java-logo1.jpg");
 
-                pst.setBinaryStream(1, fin, (int) img.length());
-                pst.executeUpdate();
-            } catch (IOException ex) {
-                Logger.getLogger(JavaPostgreSqlWriteImage.class.getName()).log(
-                    Level.SEVERE, ex.getMessage(), ex);
+            try (FileOutputStream fos = new FileOutputStream(myFile)) {
+
+                int len = rs.getInt(2);
+                byte[] buf = rs.getBytes("data");
+                fos.write(buf, 0, len);
             }
 
-        } catch (SQLException ex) {
+        } catch (IOException | SQLException ex) {
 
-            Logger lgr = Logger.getLogger(JavaPostgreSqlWriteImage.class.getName());
+            Logger lgr = Logger.getLogger(JavaPostgreSqlReadImage.class.getName());
             lgr.log(Level.SEVERE, ex.getMessage(), ex);
         }
     }
